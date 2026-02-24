@@ -1,0 +1,11 @@
+.env
+memory/vectors/
+memory/chats/
+*.zip
+.env
+chroma.sqlite3
+*.bin
+.openclaw/
+daily-scan/
+today.txt
+load_env.py
